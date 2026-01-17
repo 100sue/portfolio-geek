@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Alexis - Designer UI/UX & Développeur Web créatif spécialisé dans les expériences digitales uniques.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="/asset/logo-favicon.png" />
+    <link rel="stylesheet" href="style.css">
+  <title>Roland APPERT | Designer & Développeur Web UI/UX</title>
+  <body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader">
+            <div class="loader-orb"></div>
+            <div class="loader-code">INITIALISATION UI/UX...</div>
+        </div>
+        <div class="loading-text">Chargement de l'expérience immersive...</div>
+    </div>
+
+    <!-- Fond animé interactif -->
+    <div class="animated-bg" id="animatedBg"></div>
+
+    <!-- Personnage 3D -->
+    <div class="character-3d" id="character3d">
+        <div class="character-container">
+            <canvas id="characterCanvas"></canvas>
+            <div class="character-info">Développeur Web UI/UX</div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <a href="#" class="logo">Roland <span>AP</span>PERT</a>
+            <nav class="nav-links">
+                <a href="#home">Accueil</a>
+                <a href="#about">À propos</a>
+                <a href="#process">Processus UX</a>
+                <a href="#projects">Projets</a>
+                <a href="#technologies">Technologies</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <svg>
+          <text x="40%" y="80%" text-anchor="middle">Roland APPERT</text>
+        </svg>
+                <div class="dynamic-text-container">
+                    <span class="dynamic-text">Designer d'Expériences</span>
+                </div>
+                <p>Créateur d'expériences digitales alliant design
+              innovant, performance optimale et interactions immersives. <br>Mon expertise: concevoir des expériences digitales qui anticipent les besoins de demain.</p>
+                <a href="#projects" class="btn">Explorer mes créations</a>
+            </div>
+            <div class="hero-image-placeholder">
+                <model-viewer
+                class="robo"
+                src="./models/robot_playground/scene.gltf"
+                camera-controls
+                disable-pan
+                disable-zoom
+                interaction-prompt="none"
+                field-of-view="10deg"
+                autoplay="experiment_object_159"
+              ></model-viewer>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>À propos de moi</h2>
+                <video autoplay loop muted plays-inline id="front-video">
+            <source src="./asset/videos/black-smoke.mp4" type="video/mp4">
+                </video>
+            </div>
+            <div class="about-content">
+                <div>
+                    <h3>Architecte des expériences digitales de demain</h3>
+                    <p>Passionné par l'intersection du design et de la technologie, je crée des interfaces web qui allient esthétique moderne et performance optimale avec un design d'interface innovant et un développement front-end de pointe.</p>
+                    <p>Créer des produits digitaux qui ne se contentent pas de répondre aux besoins actuels, mais qui anticipent les interactions de demain.</p>
+                    <p>Mon objectif est de créer des interfaces qui ne sont pas seulement belles, mais qui racontent une histoire et créent une connexion émotionnelle avec les utilisateurs.</p>
+                </div>
+                <div>
+                    <div class="skills-container">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h4>UX Strategist</h4>
+                            <p>Conception d'expériences utilisateur basées sur la recherche, les tests et les données comportementales.</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                            <h4>UI Designer Avancé</h4>
+                            <p>Création d'interfaces visuellement innovantes avec systèmes de design cohérents et animations complexes.</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-code"></i>
+                            </div>
+                            <h4>Développement Front-end</h4>
+                            <p>Expert en technologies modernes: React, Vue, Three.js, GSAP, WebGL et animations performantes.</p>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i class="fas fa-rocket"></i>
+                            </div>
+                            <h4>Performance Web</h4>
+                            <p>Optimisation des performances, chargement progressif, et expériences fluides sur tous les appareils.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sous-section Processus UX -->
+            <div id="process" class="sub-section">
+                <h3><i class="fas fa-sitemap"></i> Mon Processus UX</h3>
+                <model-viewer
+                class="robo"
+                src="./models/small_glytchbug.glb"
+                camera-controls
+                disable-pan
+                disable-zoom
+                interaction-prompt="none"
+                field-of-view="10deg"
+                autoplay="experiment_object_159"
+              ></model-viewer>
+                <div class="sub-section-content">
+                    <div class="process-step">
+                        <div class="step-number">01</div>
+                        <h4 class="step-title">Recherche & Analyse</h4>
+                        <p>Compréhension approfondie des utilisateurs, de leurs besoins, comportements et points de friction à travers des entretiens, questionnaires et analyse de données.</p>
+                        <div class="tech-stack">
+                            <span class="tech-item">User Interviews</span>
+                            <span class="tech-item">Analytics</span>
+                            <span class="tech-item">Personas</span>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">02</div>
+                        <h4 class="step-title">Architecture & Wireframing</h4>
+                        <p>Création de la structure informationnelle, parcours utilisateur et wireframes interactifs pour valider les concepts avant le design visuel.</p>
+                        <div class="tech-stack">
+                            <span class="tech-item">Figma</span>
+                            <span class="tech-item">User Flows</span>
+                            <span class="tech-item">Prototyping</span>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">03</div>
+                        <h4 class="step-title">Design Visuel & Prototype</h4>
+                        <p>Développement du système de design, création des interfaces haute-fidélité et prototypes interactifs pour tester l'expérience utilisateur.</p>
+                        <div class="tech-stack">
+                            <span class="tech-item">Design Systems</span>
+                            <span class="tech-item">UI Design</span>
+                            <span class="tech-item">Micro-interactions</span>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <div class="step-number">04</div>
+                        <h4 class="step-title">Développement & Tests</h4>
+                        <p>Implémentation technique avec code optimisé, tests utilisateurs itératifs et ajustements basés sur les retours pour une expérience parfaite.</p>
+                        <div class="tech-stack">
+                            <span class="tech-item">React/Vue</span>
+                            <span class="tech-item">Testing</span>
+                            <span class="tech-item">Optimisation</span>
+                        </div>
+                    </div>
+                </div>
+    
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-title">
+                <h2>Projets</h2>
+                <model-viewer
+                class="robo"
+                src="./models/robot_carton.glb"
+                camera-controls
+                disable-pan
+                disable-zoom
+                interaction-prompt="none"
+                field-of-view="10deg"
+                autoplay="experiment_object_159"
+              ></model-viewer>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Dashboard IA">
+                    </div>
+                    <div class="project-info">
+                        <h3>Reseau social Entreprise</h3>
+                        <p>Reseau social interne d'entreprise facilitant les interactions entre collègues
+                dans un cadre plus informel. <br> Application S.E.V.N (Sql, Express, Vite, Node) 
+                - Back-end et Front-end -</p>
+                        <div class="project-tags">
+                            <span class="tag">Vue</span>
+                            <span class="tag">SQL</span>
+                            <span class="tag">Node</span>
+                            <span class="tag">Vite</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Réalité Virtuelle">
+                    </div>
+                    <div class="project-info">
+                        <h3>App consuming an API</h3>
+                        <p>Applications utilisant des API: tel que App CovidTracker 
+                (Application conçue pour savoir en temps réel, le nombre de cas de malades du Covid )
+                , App SearchMarvel, App SearchMovies.</p>
+                        <div class="project-tags">
+                            <span class="tag">Vue</span>
+                            <span class="tag">Node</span>
+                            <span class="tag">Vite</span>
+                            <span class="tag">API Integration</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Application Santé">
+                    </div>
+                    <div class="project-info">
+                        <h3>Portfolio</h3>
+                        <p>Portfolio utilisant differents styles et design (Glassmorphism, Neumorphisme, ClayMorphism, SkeuMorphism,...), 
+                ainsi que diverses et intelligentes micro-interactions.
+                Expérience web immersive combinant WebGL et interactions
+                gestuelles.</p>
+                        <div class="project-tags">
+                            <span class="tag">Three.js</span>
+                            <span class="tag">Shaders</span>
+                            <span class="tag">GSAP</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-img">
+                        <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1770&q=80" alt="Application Santé">
+                    </div>
+                    <div class="project-info">
+                        <h3>Application Santé Connectée</h3>
+                        <p>Interface de suivi santé avec intégration de wearables, visualisations biométriques personnalisées et recommandations basées sur l'IA pour le bien-être.</p>
+                        <div class="project-tags">
+                            <span class="tag">Vue.js</span>
+                            <span class="tag">API Integration</span>
+                            <span class="tag">Data Visualization</span>
+                            <span class="tag">Mobile First</span>
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+
+            <!-- Sous-section Technologies -->
+            <div id="technologies" class="sub-section">
+                <h3><i class="fas fa-microchip"></i> Stack Technologique</h3>
+                 <model-viewer
+                class="robo"
+                src="./models/audras_moon.glb"
+                camera-controls
+                disable-pan
+                disable-zoom
+                interaction-prompt="none"
+                field-of-view="10deg"
+                autoplay="experiment_object_159"
+              ></model-viewer>
+                <div class="sub-section-content">
+                    <div class="process-step">
+                        <h4 class="step-title">Design & Prototypage</h4>
+                        <p>Outils de conception et prototypage pour créer des interfaces innovantes et tester les expériences utilisateur avant développement.</p>
+                        <div class="tech-stack">
+                            <span class="tech-item">Figma</span>
+                            <span class="tech-item">Adobe XD</span>
+                            <span class="tech-item">Sketch</span>
+                            <span class="tech-item">Principle</span>
+                            <span class="tech-item">ProtoPie</span>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <h4 class="step-title">Développement Frontend</h4>
+                        <p>Technologies modernes pour créer des interfaces performantes, réactives et accessibles sur tous les appareils.</p>
+                        <div class="tech-stack">
+                            <span class="tech-item">React.js</span>
+                            <span class="tech-item">Vue.js</span>
+                            <span class="tech-item">TypeScript</span>
+                            <span class="tech-item">Next.js</span>
+                            <span class="tech-item">Sass/SCSS</span>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <h4 class="step-title">Animations & 3D</h4>
+                        <p>Bibliothèques pour créer des animations complexes, des interactions avancées et des expériences 3D dans le navigateur.</p>
+                        <div class="tech-stack">
+                            <span class="tech-item">GSAP</span>
+                            <span class="tech-item">Three.js</span>
+                            <span class="tech-item">Framer Motion</span>
+                            <span class="tech-item">WebGL</span>
+                            <span class="tech-item">Canvas API</span>
+                        </div>
+                    </div>
+                    <div class="process-step">
+                        <h4 class="step-title">Performance & Testing</h4>
+                        <p>Outils pour garantir des applications rapides, fiables et offrant une expérience utilisateur optimale sur toutes les plateformes.</p>
+                        <div class="tech-stack">
+                            <span class="tech-item">Webpack</span>
+                            <span class="tech-item">Jest</span>
+                            <span class="tech-item">Cypress</span>
+                            <span class="tech-item">Lighthouse</span>
+                            <span class="tech-item">Core Web Vitals</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Contact </h2>
+              <p>Un projet en tête ? Une idée à concrétiser ? <br> Contactez-moi pour
+            discuter de votre projet.</p>
+
+              <video autoplay loop muted plays-inline id="front-video">
+            <source src="./asset/videos/trasfo-smoke-fire.mp4" type="video/mp4">
+        </video>
+            </div>
+            <div class="contact-form">
+                <form id="contactForm" action="https://api.web3forms.com/submit" method="post">
+                    <input type="hidden" name="access_key" value="8eebc0df-fa72-4529-ab9b-3da918bb297b">
+                    <div class="form-group">
+                        <label for="name">Votre identité numérique</label>
+                        <input type="text" id="name" name="name" placeholder="Entrez votre nom" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Adresse de communication</label>
+                        <input type="email" id="email" name="email" placeholder="votre@email.futur" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Nature du message</label>
+                        <input type="text" id="subject" name="subject" placeholder="Sujet de votre transmission" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Votre message</label>
+                        <textarea id="message" name="message" placeholder="Décrivez votre projet ou posez vos questions..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit"><span>Transmettre le message</span></button>
+                </form>
+            </div>
+             <model-viewer
+                class="robo"
+                src="./models/starliner.glb"
+                camera-controls
+                disable-pan
+                disable-zoom
+                interaction-prompt="none"
+                field-of-view="10deg"
+                autoplay="experiment_object_159"
+              ></model-viewer>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>DevUIX </h3>
+                    <p>Créateur d'expériences digitales qui repoussent les limites du design et de la technologie.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-github" aria-label="github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in" aria-label="github"></i></a>
+                        <a href="#"><i class="fab fa-dribbble" aria-label="github"></i></a>
+                        <a href="#"><i class="fab fa-codepen" aria-label="github"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Accueil</a></li>
+                        <li><a href="#about"><i class="fas fa-chevron-right"></i> À propos</a></li>
+                        <li><a href="#process"><i class="fas fa-chevron-right"></i> Processus UX</a></li>
+                        <li><a href="#projects"><i class="fas fa-chevron-right"></i> Projets</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Expertises</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> UI/UX Design</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Développement Frontend</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Animations Web</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Design 3D Interactif</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-envelope"></i> scoreur@gmail..com</a></li>
+                        <li><a href="#"><i class="fas fa-phone"></i> +33 1 23 45 67 89</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> Paris, France</a></li>
+                        <li><a href="#"><i class="fas fa-globe"></i> https://github.com/100sue</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Roland APPERT Tous droits réservés.</p>
+                <p>Conçu avec imagination et technologie de pointe pour une expérience immersive.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script
+      type="module"
+      src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/@google/model-viewer/dist/model-viewer-legacy.js"
+    ></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/TextPlugin.min.js"></script>
+
+
+  <!-- Main Script -->
+  <script src="main.js"></script>
+
+
+    
+</body>
+</html>
